@@ -16,4 +16,4 @@ The rule on that field was `array`. A JSON list and a JSON object both become a 
 
 ## 📎 Read Full
 
-[Laravel's array Rule Doesn't Check the Shape You Think](https://dev.to/tegos/PLACEHOLDER)
+[Laravel's array Rule Doesn't Check the Shape You Think](https://dev.to/tegos/laravels-array-rule-doesnt-check-the-shape-you-think-11em)
